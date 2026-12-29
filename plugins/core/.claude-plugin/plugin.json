@@ -1,4 +1,5 @@
 {
   "name": "core",
-  "description": "Engineering principles for every project, in any language"
+  "description": "Engineering principles for every project, in any language",
+  "license": "MIT"
 }

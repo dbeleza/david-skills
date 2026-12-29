@@ -55,6 +55,10 @@ If a skill named here is not installed, carry on without it.
 - Lasting facts go in `docs/`, as `documentation.md` describes. Once a plan is implemented, move what still matters there and delete the plan file.
 ```
 
+## License
+
+`plugins/core` is MIT licensed, see `plugins/core/LICENSE`. The copied skills keep their original licenses, listed below.
+
 ## Third-party skills in this repository
 
 - `plugins/android`: copy of [android/skills](https://github.com/android/skills) (Apache 2.0, see `plugins/android/LICENSE.txt`). The skill folders were reorganised into `skills/<name>`.
