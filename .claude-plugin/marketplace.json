@@ -5,6 +5,11 @@
   },
   "plugins": [
     {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Engineering principles for every project"
+    },
+    {
       "name": "android",
       "source": "./plugins/android",
       "description": "Cópia de android/skills (Apache 2.0)"
