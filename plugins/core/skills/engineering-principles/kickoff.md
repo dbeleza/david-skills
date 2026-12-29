@@ -22,6 +22,21 @@ Interview the user about the topics below. Ask in small rounds, give a recommend
 
 Done when every topic is decided, marked as not applicable, or listed as an open question with the point by which it must be answered. The user has confirmed the summary.
 
+### Companion skills
+
+Once the platforms are settled, compare the skills available in this session with this table. Tell the user in one message which relevant ones are missing and what each would add, then let them choose. The user installs them: in the Claude app through **Plugins → Add → Add marketplace**, or in the terminal with `/plugin marketplace add <marketplace>`. New skills need a new session or `/reload-plugins`.
+
+| Project | Skills | Marketplace |
+|---|---|---|
+| Any | `tdd`, `diagnosing-bugs`, `code-review` | `mattpocock/skills` |
+| Any | `writing-plans`, `executing-plans` | `obra/superpowers` |
+| iOS / macOS | `swiftui-pro` | `twostraws/SwiftUI-Agent-Skill` |
+| iOS / macOS | `swift-concurrency-pro` | `twostraws/swift-concurrency-agent-skill` |
+| Android | the `android` plugin | `dbeleza/david-skills` |
+| Web | the `web` plugin | `dbeleza/david-skills` |
+
+Ask once. If the user declines or does not answer, carry on: these principles stand on their own.
+
 ## 2. Record
 
 Write the answers into `docs/`, following [documentation.md](documentation.md): product scope and architecture in `architecture.md`, hard-to-reverse choices in `decisions/`, open questions in `status.md`. Write `CLAUDE.md` with what the app is, its commands and pointers to `docs/`.

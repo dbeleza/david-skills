@@ -12,12 +12,12 @@
     {
       "name": "android",
       "source": "./plugins/android",
-      "description": "Cópia de android/skills (Apache 2.0)"
+      "description": "Copy of android/skills (Apache 2.0)"
     },
     {
       "name": "web",
       "source": "./plugins/web",
-      "description": "Cópia de skills da Vercel (MIT)"
+      "description": "Copy of two Vercel skills (MIT)"
     }
   ]
 }
