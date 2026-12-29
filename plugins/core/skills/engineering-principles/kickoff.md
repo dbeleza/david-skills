@@ -8,6 +8,8 @@ Settle what is expensive to change later, then prove the foundation with one thi
 
 Interview the user about the topics below. Ask in small rounds, give a recommended answer with each question, and skip what does not apply. Look up facts yourself, and leave the decisions to the user.
 
+When an answer makes the project noticeably bigger (another platform, a backend, accounts), say so before the next question: what it adds, and the smallest alternative that still solves the problem.
+
 | Topic | Settle |
 |---|---|
 | **Product** | The problem, who has it, what v1 includes and what it leaves out |
@@ -39,7 +41,7 @@ Ask once. If the user declines or does not answer, carry on: these principles st
 
 ## 2. Record
 
-Write the answers into `docs/`, following [documentation.md](documentation.md): product scope and architecture in `architecture.md`, hard-to-reverse choices in `decisions/`, open questions in `status.md`. Write `CLAUDE.md` with what the app is, its commands and pointers to `docs/`.
+Write the answers into `docs/`, following [documentation.md](documentation.md): product scope and architecture in `architecture.md`, hard-to-reverse choices in `decisions/`, open questions in `status.md`. Create `status.md` now, before any code, and rewrite it at the end of every phase below. Write `CLAUDE.md` with what the app is, its commands and pointers to `docs/`.
 
 ## 3. Lay the foundation
 
@@ -49,7 +51,9 @@ Write the answers into `docs/`, following [documentation.md](documentation.md): 
 - Environment configuration, with secrets outside the repository
 - For apps with UI: design tokens, localisation and the component catalogue, following [ui.md](ui.md)
 
-Done when CI passes on a clean checkout, and you have seen it fail on a broken test.
+Put the CI steps in a script that also runs locally. Creating the remote repository needs its own yes from the user, as the Safety rules in [SKILL.md](SKILL.md) say. If they prefer to stay local, commit the CI file and run the script instead.
+
+Done when the CI steps pass on a clean checkout, remotely or locally, and you have seen them fail on a broken test.
 
 ## 4. Walking skeleton
 

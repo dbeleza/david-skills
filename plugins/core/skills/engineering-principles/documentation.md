@@ -26,7 +26,7 @@ Leave out what the code already shows. Write down rules, reasons and constraints
 
 | File | Update when |
 |---|---|
-| `status.md` | Every non-trivial task ends |
+| `status.md` | The project starts, a milestone is reached, or a non-trivial task ends |
 | `business-rules/` | A rule is added, changed or removed |
 | `architecture.md` | The scope, a layer, a module or a data flow changes |
 | `decisions/` | A choice would be costly to reverse |
@@ -34,7 +34,7 @@ Leave out what the code already shows. Write down rules, reasons and constraints
 
 ## status.md
 
-Saves the work before the context is compacted or the session ends. **Rewrite** it each time, within about 40 lines. In a long task, also rewrite it at each milestone, because compaction can come without warning.
+Saves the work before the context is compacted or the session ends. **Rewrite** it each time, within about 40 lines. Compaction can come without warning, so in a long task the milestones matter more than the end.
 
 ```markdown
 # Status

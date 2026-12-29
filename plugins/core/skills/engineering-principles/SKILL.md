@@ -39,6 +39,7 @@ Any rule here can be broken for a good reason: name the rule and give the reason
 
 - **Input:** validate everything that crosses a trust boundary (user, network, file, deep link).
 - **Errors:** handle each one or propagate it with context. Every failure is visible to the user, the caller or the logs.
+- **Outside this computer:** ask right before each action that creates or changes something remote: a repository, a push to a new remote, a cloud resource, a deployment, an account. Say what it creates, where and whether it costs money. Approval of a plan or summary does not cover it.
 - **Dependencies:** prefer the platform and what the project already has. Ask before adding a new one, stating what it saves and what it costs.
 
 ## Tests
