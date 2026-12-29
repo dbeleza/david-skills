@@ -51,6 +51,7 @@ If a skill named here is not installed, carry on without it.
 - New app or service: follow its `kickoff.md` instead of `superpowers:brainstorming`.
 - TDD, debugging, code review and module design: use Matt Pocock's skills (`tdd`, `diagnosing-bugs`, `code-review`, `codebase-design`) instead of the Superpowers equivalents.
 - Exploring a feature, writing plans and executing them: use the Superpowers skills, unless I started a Matt Pocock flow such as `/grill-with-docs` or `/to-spec`. Then stay in that flow.
+- Also use the platform skills that match the code: `swiftui-pro` and `swift-concurrency-pro` for Swift, the `android` skills for Android, the `web` skills for web.
 - Lasting facts go in `docs/`, as `documentation.md` describes. Once a plan is implemented, move what still matters there and delete the plan file.
 ```
 

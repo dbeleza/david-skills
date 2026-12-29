@@ -18,6 +18,7 @@ Any rule here can be broken for a good reason: name the rule and give the reason
    - Touching UI, components, styles, animation or user-facing text: read [ui.md](ui.md).
    - Starting an app or service: read [kickoff.md](kickoff.md) and follow it before writing features.
    - Changing a business rule or the architecture: read [documentation.md](documentation.md).
+   - Writing code for a platform or framework: also use any installed skill that matches it.
 3. **Build with TDD.** Red, green, refactor for all logic, and a failing test that reproduces the bug before every bug fix. Use the `tdd` skill if it is available. Verify visual work (layout, animation) in the component catalogue instead.
 4. **Finish.** Meet every item in [Definition of done](#definition-of-done).
 
