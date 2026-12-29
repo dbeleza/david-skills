@@ -1,0 +1,9 @@
+{
+  "name": "david-skills",
+  "owner": { "name": "David" },
+  "plugins": [
+    { "name": "meu", "source": "./plugins/meu", "description": "As minhas skills" },
+    { "name": "android", "source": "./plugins/android", "description": "Cópia de android/skills (Apache 2.0)" },
+    { "name": "web", "source": "./plugins/web", "description": "Cópia de skills da Vercel (MIT)" }
+  ]
+}
